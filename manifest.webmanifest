@@ -1,0 +1,11 @@
+{
+  "name": "MON ARGENT — Gestion des dépenses",
+  "short_name": "MON ARGENT",
+  "description": "Je contrôle mon argent, pas l'inverse. Revenus, dépenses, budgets, épargne mariage, dettes et objectifs.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f4f1",
+  "theme_color": "#1f6f5c",
+  "orientation": "portrait",
+  "lang": "fr"
+}
